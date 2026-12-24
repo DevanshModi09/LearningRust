@@ -31,9 +31,8 @@ fn five() -> i32 {
 
 
 
-fn plus_one(x: i32) -> i32 {
-    x + 1;
-    //This will give an error because we are not returning anything;
-    //But the function signature expects to return a i32;
-};
+//  fn plus_one(x: i32) -> i32 {
+//      x + 1;   This will give an error because we are not returning anything;
+//      But the function signature expects to return a i32;
+//  }
 
