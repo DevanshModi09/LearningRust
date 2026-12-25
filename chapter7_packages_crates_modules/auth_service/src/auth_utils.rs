@@ -1,4 +1,3 @@
-
 pub fn login(creds: self::models::Credentials) {
     crate::database::get_user(creds)
 }
