@@ -1,31 +1,38 @@
 fn main() {
-    // let v: Vec<i32> = Vec::new();
-    // let v = vec![1,2,3];
+    // let mut s = String::new();
+    let data = "initial contents";
+    println!("{}", data);
 
-    // let mut v = Vec::new();
+    let s = data.to_string();
+    println!("{}", s);
 
-    // v.push(5);
-    // v.push(6);
-    // v.push(7);
-    // v.push(8);
-
-    // let mut v = vec![1, 2, 3, 4,5];
-
-    // let first = &v[0];
-
-
-    // v.push(6);
-
-    // println!("The first element is : {first}");
-    let v = vec![100,32,57];
-    for i in &v{
-        println!("{i}");
-    }
-
-    let mut v= vec![100,32,57];
-
-    for i in &mut v{
-        *i +=50;
-    }
+    //Another way to do this is
+    let s = "initial contents".to_string();
+    println!("{}", s);
+    //Another method and what we have already used is this :
+    let s = String::from("Kabhi jo badal barse is a very good song");
+    println!("{}", s);
+    //strings are utf-8 encoded , so we can include any properly encoded data in them
+    let hello = String::from("السلام عليكم");
+    println!("{}", hello);
+    let hello = String::from("Dobrý den");
+    println!("{}", hello);
+    let hello = String::from("Hello");
+    println!("{}", hello);
+    let hello = String::from("שלום");
+    println!("{}", hello);
+    let hello = String::from("नमस्ते");
+    println!("{}", hello);
+    let hello = String::from("こんにちは");
+    println!("{}", hello);
+    let hello = String::from("안녕하세요");
+    println!("{}", hello);
+    let hello = String::from("你好");
+    println!("{}", hello);
+    let hello = String::from("Olá");
+    println!("{}", hello);
+    let hello = String::from("Здравствуйте");
+    println!("{}", hello);
+    let hello = String::from("Hola");
+    println!("{}", hello);
 }
-
