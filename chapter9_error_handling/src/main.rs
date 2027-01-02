@@ -1,4 +1,24 @@
+use std::fs::File;
+use std::io::ErrorKind;
+
 fn main() {
-    let v = vec![2, 23, 3, 34];
-    v[29];
+    let greeting_file_result = File::open("hello.txt");
+
+    let greeting_file = match greeting_file_result {
+        Ok(file) => file,
+        Err(error) => match error.kind() {
+            ErrorKind::NotFound => match File::create("hello.txt") {
+                Ok(fc) => fc,
+                Err(e) => panic!("Problem creating the file: {e:?}"),
+            },
+            _ => {
+                panic!("Problem opening the file: {error:?}");
+            }
+        },
+    };
+    //Another method is unwrap which will call the panic macro for us automatically
+    let greeting_file = File::open("hello.text").unwrap();
+    //Similarly , expect lets us also choose a panic message
+    let greeting_file =
+        File::open("hello.txt").expect("hello.txt should be included in this project");
 }
