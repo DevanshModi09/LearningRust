@@ -1,3 +1,4 @@
 fn main() {
-    println!("Hello, world!");
+    let v = vec![2, 23, 3, 34];
+    v[29];
 }
